@@ -1,0 +1,342 @@
+<!--
+  templateType: "page"
+  label: "Thank you page - download"
+  screenshotPath: "../images/template-previews/ty-download.png"
+  scaffoldSchemaPath: "./schemas/ty-download.scaffold_schema.json"
+  isAvailableForNewContent: true
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOAT Cyber - Total Cyber Security</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc; /* Light background for brightness */
+    color: #334155; /* Darker text for readability */
+}
+html {
+    scroll-behavior: smooth; /* Fallback for browsers that support it */
+}
+.gradient-button {
+    background-image: linear-gradient(to right, #6366f1, #8b5cf6); /* Purple gradient */
+    transition: all 0.3s ease;
+}
+.gradient-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+.card-shadow {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+.icon-circle {
+    background-color: #e0e7ff; /* Light blue for icons */
+    color: #4f46e5; /* Darker blue for icon itself */
+}
+/* Strikethrough style */
+.strikethrough-price {
+    text-decoration: line-through;
+    color: #94a3b8; /* A bit lighter color for struck text */
+    font-size: 0.8em; /* Slightly smaller */
+    margin-right: 5px; /* Space before the new price */
+}
+</style>
+  {# HubSpot Standard Header Includes #}
+  {{ standard_header_includes }}
+</head>
+<body class="antialiased">
+<!-- Header Section -->
+<header class="bg-white shadow-sm py-4 sticky top-0 z-50">
+    <div class="container mx-auto px-4 flex justify-between items-center">
+        <div class="flex items-start">
+            <img src="https://static.wixstatic.com/media/fc1135_1509126898ac407c8e61a2417cd72a53~mv2.png" alt="Moat CB Logo" class="h-20 w-auto rounded-md">
+            <span class="ml-3 text-2xl font-bold text-blue-900">MOAT</span>
+        </div>
+        <nav>
+            <ul class="flex space-x-6">
+                <li><a href="#features" class="text-gray-600 hover:text-indigo-600 font-medium">Features</a></li>
+                <li><a href="#pricing" class="text-gray-600 hover:text-indigo-600 font-medium">Pricing</a></li>
+                <li><a href="#faq" class="text-gray-600 hover:text-indigo-600 font-medium">FAQ</a></li>
+                <li><a href="#contact" class="text-gray-600 hover:text-indigo-600 font-medium">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="bg-white py-16 md:py-20 text-center rounded-b-xl shadow-lg">
+    <div class="container mx-auto px-4">
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight text-gray-900 mb-6">
+            One Platform. <span class="text-indigo-600">Total Security.</span>
+        </h1>
+        <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+            Unified Cybersecurity for Modern Enterprises is now Available to Startups, Freelancers, Solopreneurs & Remote Workers.
+        </p>
+        <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+            Moat unified security platform, brings together prevention, detection, access control, and response—seamlessly across your IT ecosystem.
+        </p>
+        <a href="#pricing" class="gradient-button text-white font-bold py-3 px-8 rounded-full text-lg inline-block shadow-lg">
+            Comprehensive Security, Simplified
+        </a>
+    </div>
+</section>
+
+<!-- The Problem Section -->
+<section class="py-12 md:py-16 bg-gray-50">
+    <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+        <div class="text-center md:text-left">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">The Problem</h2>
+            <p class="text-lg text-gray-700 mb-4">
+                You handle sensitive data.
+                You work not only in your office, but from coffee shops, airports, or home
+                Wi-Fi. You don't have time to become a cybersecurity expert.
+            </p>
+            <p class="text-lg text-gray-700">
+                One successful attack could destroy everything you've built.
+            </p>
+        </div>
+        <div class="space-y-4">
+            <div class="flex items-center bg-white p-4 rounded-lg card-shadow">
+                <span class="text-red-500 text-2xl mr-4">❌</span>
+                <p class="text-gray-700">Lost client files = lost clients</p>
+            </div>
+            <div class="flex items-center bg-white p-4 rounded-lg card-shadow">
+                <span class="text-red-500 text-2xl mr-4">❌</span>
+                <p class="text-gray-700">Ransomware = business shutdown</p>
+            </div>
+            <div class="flex items-center bg-white p-4 rounded-lg card-shadow">
+                <span class="text-red-500 text-2xl mr-4">❌</span>
+                <p class="text-gray-700">Data breach = reputation ruined</p>
+            </div>
+            <div class="flex items-center bg-white p-4 rounded-lg card-shadow">
+                <span class="text-red-500 text-2xl mr-4">❌</span>
+                <p class="text-gray-700">Recovery costs = months of lost income</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- The Solution / Features Section -->
+<section id="features" class="py-12 md:py-16">
+    <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-8">The Solution</h2>
+        <div class="max-w-3xl mx-auto mb-8">
+            <p class="text-xl font-semibold text-center mb-2">
+                <a href="https://heimdalsecurity.com/" target="_blank" rel="noopener noreferrer" class="text-blue-700 hover:text-blue-900 underline">Trusted Partnership with Heimdal Security</a>
+            </p>
+            <p class="text-lg text-gray-700 text-left">
+                Moat delivers enterprise-grade cybersecurity through Heimdal Security’s award-winning platform, a leader in cybersecurity with over 10 years of proven protection —to provide unified security that covers everything from endpoints to email, identity to cloud infrastructure.
+            </p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="bg-white p-8 rounded-lg card-shadow flex flex-col items-center text-center">
+                <div class="icon-circle w-16 h-16 flex items-center justify-center rounded-full mb-4 text-3xl">🔐</div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Always-On Protection</h3>
+                <p class="text-gray-600">Advanced threat detection software monitors your systems 24/7, blocking attacks before they reach you.</p>
+            </div>
+            <div class="bg-white p-8 rounded-lg card-shadow flex flex-col items-center text-center">
+                <div class="icon-circle w-16 h-16 flex items-center justify-center rounded-full mb-4 text-3xl">👨‍💻</div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Real Human Monitoring</h3>
+                <p class="text-gray-600">Security experts watch your systems around the clock—not just automated software alerts.</p>
+            </div>
+            <div class="bg-white p-8 rounded-lg card-shadow flex flex-col items-center text-center">
+                <div class="icon-circle w-16 h-16 flex items-center justify-center rounded-full mb-4 text-3xl">📞</div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">Phone Support</h3>
+                <p class="text-gray-600">Talk to a real cybersecurity expert when something goes wrong—no chatbots or ticket systems.</p>
+            </div>
+            <div class="bg-white p-8 rounded-lg card-shadow flex flex-col items-center text-center">
+                <div class="icon-circle w-16 h-16 flex items-center justify-center rounded-full mb-4 text-3xl">⚡️</div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-3">5-Minute Software Installation</h3>
+                <p class="text-gray-600">Simple download and setup—our cybersecurity engineers do the work, zero tech skills needed.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- What it Stops Section -->
+<section class="py-12 md:py-16 bg-gray-50">
+    <div class="container mx-auto px-4 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Simplify your security operations</h2>
+        <p class="text-lg text-gray-700 max-w-3xl mx-auto mb-12">one comprehensive solution that gives you total control and peace of mind.</p>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="flex items-center bg-white p-6 rounded-lg card-shadow">
+                <span class="text-green-500 text-2xl mr-4">✅</span>
+                <p class="text-gray-700">Ransomware attacks before they encrypt your files</p>
+            </div>
+            <div class="flex items-center bg-white p-6 rounded-lg card-shadow">
+                <span class="text-green-500 text-2xl mr-4">✅</span>
+                <p class="text-gray-700">Hackers from stealing client data</p>
+            </div>
+            <div class="flex items-center bg-white p-6 rounded-lg card-shadow">
+                <span class="text-green-500 text-2xl mr-4">✅</span>
+                <p class="text-gray-700">Malware from destroying your work</p>
+            </div>
+            <div class="flex items-center bg-white p-6 rounded-lg card-shadow">
+                <span class="text-green-500 text-2xl mr-4">✅</span>
+                <p class="text-gray-700">Phishing emails from compromising your accounts</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Section -->
+<section id="pricing" class="py-12 md:py-16">
+    <div class="container mx-auto px-4 text-center">
+        <p class="text-2xl md:text-3xl font-bold text-purple-700 mb-4 animate-pulse">
+            Lock in our lowest-ever price until 2027. This offer has limited Spots and is filling up fast.
+        </p>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12">Choose Your Cybersecurity Software Plan</h2>
+        <div class="grid lg:grid-cols-3 gap-8 max-w-5xl mx-auto items-stretch">
+            <!-- Essential Plan -->
+            <div class="bg-white p-8 rounded-lg card-shadow flex flex-col items-center text-center border-2 border-indigo-100">
+                <img src="https://static.wixstatic.com/media/fc1135_1509126898ac407c8e61a2417cd72a53~mv2.png" alt="Moat Cyber Security Logo" class="w-20 h-20 rounded-md mb-6">
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">MOAT Essential</h3>
+                <p class="text-4xl font-extrabold text-indigo-600 mb-6">
+                    <span class="strikethrough-price">$39</span>$XX<span class="text-xl font-normal text-gray-500">/mo</span>
+                </p>
+                <p class="text-gray-700 mb-6">Complete cybersecurity software protection:</p>
+                <div class="flex-grow flex flex-col justify-between">
+                    <ul class="text-left text-gray-600 space-y-2 mb-8 w-full">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Advanced Antivirus & Anti-Malware</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Ransomware Protection</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>DNS Security Filtering</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>24/7 Threat Hunting</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Security Operations Center (SOC) Monitoring</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Advanced Email Protection</li>
+                    </ul>
+                    <a href="https://0xq5rc-bu.myshopify.com/" target="_blank" rel="noopener noreferrer" class="gradient-button text-white font-bold py-3 px-8 rounded-full text-lg inline-block shadow-lg">Buy Now</a>
+                </div>
+            </div>
+            <!-- Pro Plan -->
+            <div class="bg-white p-8 rounded-lg card-shadow flex flex-col items-center text-center border-2 border-indigo-600 relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-indigo-600 text-white text-xs font-bold px-4 py-1 rounded-bl-lg">POPULAR</div>
+                <img src="https://static.wixstatic.com/media/fc1135_1509126898ac407c8e61a2417cd72a53~mv2.png" alt="Moat Cyber Security Logo" class="w-20 h-20 rounded-md mb-6">
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">MOAT Pro</h3>
+                <p class="text-4xl font-extrabold text-indigo-600 mb-6">
+                    <span class="strikethrough-price">$69</span>$XX<span class="text-xl font-normal text-gray-500">/mo</span>
+                </p>
+                <p class="text-gray-700 mb-6">Everything in Essential, plus:</p>
+                <div class="flex-grow flex flex-col justify-between">
+                    <ul class="text-left text-gray-600 space-y-2 mb-8 w-full">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Application Control & Blocking</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>IT Asset Management</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Automatic Patch Management</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>$100K Cyber Insurance Warranty</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Direct Phone Support</li>
+                    </ul>
+                     <a href="https://0xq5rc-bu.myshopify.com/" target="_blank" rel="noopener noreferrer" class="gradient-button text-white font-bold py-3 px-8 rounded-full text-lg inline-block shadow-lg">Buy Now</a>
+                </div>
+            </div>
+            <!-- WhiteGlove Plan -->
+            <div class="bg-white p-8 rounded-lg card-shadow flex flex-col items-center text-center border-2 border-indigo-100">
+                <img src="https://static.wixstatic.com/media/fc1135_1509126898ac407c8e61a2417cd72a53~mv2.png" alt="Moat Cyber Security Logo" class="w-20 h-20 rounded-md mb-6">
+                <h3 class="text-2xl font-bold text-gray-900 mb-2">WhiteGlove</h3>
+                <p class="text-4xl font-extrabold text-indigo-600 mb-6">
+                    <span class="strikethrough-price">$169</span>$XX<span class="text-xl font-normal text-gray-500">/mo</span>
+                </p>
+                <p class="text-gray-700 mb-6">Everything in MOAT Pro, plus:</p>
+                <div class="flex-grow flex flex-col justify-between">
+                    <ul class="text-left text-gray-600 space-y-2 mb-8 w-full">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>24/7 Desktop Support</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Desktop OS</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span>Desktop Software*</li>
+                        <li class="flex items-center text-sm text-gray-500 mt-2">*List Supported here</li>
+                    </ul>
+                    <a href="https://0xq5rc-bu.myshopify.com/" target="_blank" rel="noopener noreferrer" class="gradient-button text-white font-bold py-3 px-8 rounded-full text-lg inline-block shadow-lg">Buy Now</a>
+                </div>
+            </div>
+        </div>
+        <p class="text-red-500 font-semibold text-lg mt-12">
+            ⚠️ Every day without protection is a day at risk.
+        </p>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section id="faq" class="py-12 md:py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-12 text-center">Frequently Asked Questions</h2>
+        <div class="max-w-3xl mx-auto space-y-8">
+            <div class="bg-white p-6 rounded-lg card-shadow">
+                <h3 class="text-xl font-semibold text-gray-900">Is this for Mac or Windows?</h3>
+                <p class="text-gray-700 mt-2">Our cybersecurity software is designed to work seamlessly on both Windows, MacOS, and Ubuntu operating systems, providing complete protection no matter which platform you use.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg card-shadow">
+                <h3 class="text-xl font-semibold text-gray-900">You have purchased secure Enterprise software, what now?</h3>
+                <p class="text-gray-700 mt-2">When you made the purchase, you filled out an onboarding form. Our engineers will use that information to configure your security software and send you a download link. That 24hrs. You will download the installation file, double-click on it and in a few minutes your computer will be moated from the internet!</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg card-shadow">
+                <h3 class="text-xl font-semibold text-gray-900">Is this complicated to set up?</h3>
+                <p class="text-gray-700 mt-2">Not at all. We believe cybersecurity should be accessible to everyone. Our software installs in just a few clicks, and it runs quietly in the background. No technical expertise required!</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg card-shadow">
+                <h3 class="text-xl font-semibold text-gray-900">I'm just one person, do I really need this?</h3>
+                <p class="text-gray-700 mt-2">Absolutely. In fact, we built this service specifically for you. Solopreneurs and small startups are prime targets for cyberattacks because they often lack dedicated IT security. MOAT gives you that enterprise-level protection without the enterprise-level cost.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="py-12 md:py-16">
+    <div class="container mx-auto px-4">
+        <div class="max-w-xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Get in Touch</h2>
+            <p class="text-lg text-gray-600 mb-8">Have a question that wasn't answered in the FAQ? Fill out the form below and we'll get back to you as soon as possible.</p>
+        </div>
+        <div class="max-w-xl mx-auto bg-white p-8 rounded-lg card-shadow">
+            <form action="#" method="POST">
+                <div class="space-y-6">
+                    <div>
+                        <label for="name" class="text-sm font-medium text-gray-700">Full Name</label>
+                        <input type="text" name="name" id="name" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500">
+                    </div>
+                    <div>
+                        <label for="email" class="text-sm font-medium text-gray-700">Email Address</label>
+                        <input type="email" name="email" id="email" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500">
+                    </div>
+                    <div>
+                        <label for="message" class="text-sm font-medium text-gray-700">Message</label>
+                        <textarea name="message" id="message" rows="4" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-md shadow-sm focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full gradient-button text-white font-bold py-3 px-6 rounded-md text-lg">
+                            Send Message
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-800 text-white py-8 mt-12 rounded-t-xl">
+    <div class="container mx-auto px-4 text-center">
+        <p>&copy; 2024 Moat Cyber Security. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Smooth Scroll JavaScript -->
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute('href');
+            const targetElement = document.querySelector(targetId);
+            if(targetElement) {
+                targetElement.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+</script>
+
+{# HubSpot Standard Footer Includes #}
+ {{ standard_footer_includes }}
+  
+</body>
+</html>
